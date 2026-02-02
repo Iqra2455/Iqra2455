@@ -1,39 +1,50 @@
 # Hi 👋 I'm Iqra Jamali
 
 🚀 Backend Developer | C++ | PHP (Laravel)  
-🎯 GSoC 2026 Aspirant  
-🌱 Learning Data Structures & Open Source
+🎯 Google Summer of Code 2026 Aspirant  
+🌱 Learning Data Structures, Algorithms & Open Source
 
 ---
 
 ## 👩‍💻 About Me
-- I am a backend-focused developer with strong interest in open source
-- Currently improving my DSA skills in C++
-- Building real-world projects using Laravel
-- My goal is to contribute to open-source and get selected in Google Summer of Code 2026
+I am a backend-focused developer with a strong interest in building scalable systems and contributing to open-source projects.  
+Currently, I am improving my problem-solving skills using **C++** and developing real-world applications using **Laravel**.
+
+My long-term goal is to actively contribute to open-source communities and get selected for **Google Summer of Code 2026**.
 
 ---
 
 ## 🛠️ Tech Stack
-- **Languages:** C++, PHP, JavaScript
-- **Backend:** Laravel, REST APIs
-- **Frontend:** HTML, CSS, Bootstrap ,Tailwind , React (learning)
-- **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code
+- **Languages:** C++, PHP, JavaScript  
+- **Backend:** Laravel, RESTful APIs  
+- **Frontend:** HTML, CSS, React (learning)  
+- **Database:** MySQL  
+- **Tools & Platforms:** Git, GitHub, VS Code  
 
 ---
 
 ## 📌 Current Focus
-- Solving DSA problems in C++
-- Exploring GSoC organizations
-- Making my first open-source contributions
+- Practicing Data Structures & Algorithms in C++
+- Improving backend system design concepts
+- Exploring and contributing to GSoC organizations
+- Learning how large open-source projects work
+
+---
+
+## 📂 Featured Work
+- Backend projects built with Laravel
+- API-based applications
+- DSA problem-solving repositories (C++)
+
+(See pinned repositories below 👇)
 
 ---
 
 ## 📫 Connect With Me
-- GitHub: https://github.com/Iqra2455
-- LinkedIn: (Linkedin.com/in/iqra-jamali-956458327/)
-- Email: (iqrajamali67@gmail.com)
+- GitHub: https://github.com/Iqra2455  
+- LinkedIn: *(linkedin.com/in/iqra-jamali-956458327/)*  
+- Email: *(iqrajamali67@gmail.com)*  
 
 ---
-⭐ Always learning and growing
+
+⭐ Consistent learning • Clean code • Open-source mindset
