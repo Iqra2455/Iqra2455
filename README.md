@@ -8,7 +8,7 @@
 
 ## 👩‍💻 About Me
 I am a backend-focused developer with a strong interest in building scalable systems and contributing to open-source projects.  
-Currently, I am improving my problem-solving skills using **C++** and developing real-world applications using **Laravel**.
+Currently, I am improving my problem-solving skills using **C++** and developing real-world applications using **PHP//Laravel**.
 
 My long-term goal is to actively contribute to open-source communities and get selected for **Google Summer of Code 2026**.
 
@@ -32,9 +32,9 @@ My long-term goal is to actively contribute to open-source communities and get s
 ---
 
 ## 📂 Featured Work
-- Backend projects built with Laravel
+- Backend projects built with PHP/Laravel
 - API-based applications
-- DSA problem-solving repositories (C++)
+- DSA problem-solving (C++)
 
 (See pinned repositories below 👇)
 
