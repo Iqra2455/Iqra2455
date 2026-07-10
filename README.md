@@ -17,8 +17,8 @@ My long-term goal is to actively contribute to open-source communities and get s
 ## 🛠️ Tech Stack
 - **Languages:** C++, PHP, JavaScript  
 - **Backend:** Laravel, RESTful APIs  
-- **Frontend:** HTML, CSS, React (learning)  
-- **Database:** MySQL  
+- **Frontend:** HTML, CSS, React (Node.js)  
+- **Database:** MySQL , PostgreSQL  
 - **Tools & Platforms:** Git, GitHub, VS Code  
 
 ---
