@@ -20,9 +20,9 @@ My current focus is on becoming a strong **Software Engineer with an AI/Computer
 
 ### 💻 Software Engineering
 
-* **Languages:** JavaScript, TypeScript, Python, C++
+* **Languages:** JavaScript, Python, C++
 * **Frontend:** React.js, HTML, CSS
-* **Backend:** Node.js, Express.js, FastAPI
+* **Backend:** Node.js, FastAPI
 * **APIs:** REST APIs
 * **Database:** PostgreSQL, SQL
 * **Tools:** Git, GitHub, VS Code
